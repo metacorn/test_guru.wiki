@@ -1,1 +1,1 @@
-![TestGuruEntitiesRelations](https://github.com/metaphorizer/test_guru/blob/master/tmp/TestGuruEntitiesRelations.png)
+![TestGuruEntitiesRelations](https://github.com/metaphorizer/test_guru/blob/develop/public/TestGuruEntitiesRelations.png)
